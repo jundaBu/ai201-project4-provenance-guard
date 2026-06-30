@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Virtualenv
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime data (canonical audit-log sample lives in README.md)
+data/
